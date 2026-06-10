@@ -168,7 +168,7 @@ function Home() {
             <ol className="list-decimal space-y-2 pl-5 text-slate-700">
               <li>Browse products and click View Product</li>
               <li>Click Add to Cart on the product page</li>
-              <li>Review your cart and click Checkout</li>
+              <li>Review your Cart and click Checkout</li>
               <li>Enter delivery details and confirm your order</li>
             </ol>
           </div>
