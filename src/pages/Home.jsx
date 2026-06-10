@@ -112,6 +112,30 @@ function Home() {
           </article>
         </div>
       </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-10">
+        <h2 className="mb-6 text-center text-3xl font-bold text-[#1f3864]">
+          See What Merkato Store Offers
+        </h2>
+
+        <div className="mx-auto max-w-4xl overflow-hidden rounded-lg bg-white shadow-md">
+          <video
+            className="w-full"
+            controls
+            poster="/images/video-thumbnail.jpg"
+          >
+            <source src="/videos/promo.mp4" type="video/mp4" />
+            Your browser does not support the video element.
+          </video>
+
+          <div className="p-4 text-center">
+            <p className="text-slate-700">
+              Merkato Store brings African and Middle Eastern products to your
+              doorstep.
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
