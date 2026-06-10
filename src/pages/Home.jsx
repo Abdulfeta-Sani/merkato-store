@@ -136,6 +136,44 @@ function Home() {
           </div>
         </div>
       </section>
+
+      <section className="mx-auto max-w-7xl px-4 py-10">
+        <div className="grid gap-8 md:grid-cols-2">
+          <div>
+            <h2 className="mb-4 text-3xl font-bold text-[#1f3864]">
+              About Merkato Store
+            </h2>
+            <p className="mb-4 text-slate-700">
+              Merkato Store is a trusted online marketplace serving customers
+              across Africa and the Middle East since 2020.
+            </p>
+
+            <h3 className="mb-3 text-xl font-semibold text-[#1f3864]">
+              Why Shop With Us?
+            </h3>
+            <ul className="mb-6 list-disc space-y-2 pl-5 text-slate-700">
+              <li>
+                Wide variety of authentic local and international products
+              </li>
+              <li>Secure and fast delivery across 15+ countries</li>
+              <li>24/7 customer support in English, Arabic, and Amharic</li>
+              <li>Easy returns and buyer protection guarantee</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="mb-3 text-xl font-semibold text-[#1f3864]">
+              How to Order
+            </h3>
+            <ol className="list-decimal space-y-2 pl-5 text-slate-700">
+              <li>Browse products and click View Product</li>
+              <li>Click Add to Cart on the product page</li>
+              <li>Review your cart and click Checkout</li>
+              <li>Enter delivery details and confirm your order</li>
+            </ol>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
